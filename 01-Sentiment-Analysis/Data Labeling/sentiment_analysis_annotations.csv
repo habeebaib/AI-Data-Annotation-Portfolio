@@ -1,0 +1,28 @@
+﻿Review_ID,Customer_Review,Aspect,Sentiment,Supporting_Evidence
+R01,"The handbag looks beautiful, but the zip is difficult to open.",Handbag appearance,Positive,beautiful
+R01,"The handbag looks beautiful, but the zip is difficult to open.",Zip functionality,Negative,difficult to open
+R02,"The delivery was faster than expected, but the packaging was damaged.",Delivery speed,Positive,faster than expected
+R02,"The delivery was faster than expected, but the packaging was damaged.",Packaging condition,Negative,packaging was damaged
+R03,"The customer support team responded quickly, but they did not solve my problem.",Customer support response speed,Positive,responded quickly
+R03,"The customer support team responded quickly, but they did not solve my problem.",Problem resolution,Negative,did not solve my problem
+R04,"The dress fits perfectly, but the colour looks different from what was shown online.",Dress fit,Positive,fits perfectly
+R04,"The dress fits perfectly, but the colour looks different from what was shown online.",Colour accuracy,Negative,looks different from what was shown online
+R05,"The food arrived warm and tasted delicious, but the portion was too small for the price.",Food temperature,Positive,arrived warm
+R05,"The food arrived warm and tasted delicious, but the portion was too small for the price.",Taste,Positive,tasted delicious
+R05,"The food arrived warm and tasted delicious, but the portion was too small for the price.",Portion size,Negative,portion was too small
+R06,"The delivery was on time, and the product works perfectly. However, the instructions were confusing and difficult to follow.",Delivery time,Positive,on time
+R06,"The delivery was on time, and the product works perfectly. However, the instructions were confusing and difficult to follow.",Product functionality,Positive,works perfectly
+R06,"The delivery was on time, and the product works perfectly. However, the instructions were confusing and difficult to follow.",Instruction clarity and usability,Negative,confusing and difficult to follow
+R07,"The shoes are comfortable and look exactly like the pictures, but the box was badly damaged when it arrived.",Shoe comfort,Positive,comfortable
+R07,"The shoes are comfortable and look exactly like the pictures, but the box was badly damaged when it arrived.",Appearance accuracy,Positive,look exactly like the pictures
+R07,"The shoes are comfortable and look exactly like the pictures, but the box was badly damaged when it arrived.",Packaging condition,Negative,box was badly damaged
+R08,"The hotel location was excellent, and the room service was prompt. Unfortunately, the bathroom was not clean.",Hotel location,Positive,excellent
+R08,"The hotel location was excellent, and the room service was prompt. Unfortunately, the bathroom was not clean.",Room service speed,Positive,prompt
+R08,"The hotel location was excellent, and the room service was prompt. Unfortunately, the bathroom was not clean.",Bathroom cleanliness,Negative,not clean
+R09,"The laptop has a beautiful design and excellent battery life, but the screen is too dim to use outdoors.",Laptop design,Positive,beautiful design
+R09,"The laptop has a beautiful design and excellent battery life, but the screen is too dim to use outdoors.",Battery life,Positive,excellent battery life
+R09,"The laptop has a beautiful design and excellent battery life, but the screen is too dim to use outdoors.",Screen brightness,Negative,too dim
+R10,"The seller was polite and helpful, and my order arrived earlier than expected. However, one item was missing from the package.",Seller politeness,Positive,polite
+R10,"The seller was polite and helpful, and my order arrived earlier than expected. However, one item was missing from the package.",Seller helpfulness,Positive,helpful
+R10,"The seller was polite and helpful, and my order arrived earlier than expected. However, one item was missing from the package.",Delivery time,Positive,earlier than expected
+R10,"The seller was polite and helpful, and my order arrived earlier than expected. However, one item was missing from the package.",Order completeness,Negative,one item was missing
